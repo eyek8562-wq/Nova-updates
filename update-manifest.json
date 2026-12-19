@@ -1,9 +1,9 @@
 {
- "apkSha256": "2fafe17fa5888ce6a29fe1814bcbf0b0189030c9f4fff983ef7734531794d3d5",
- "apkUrl": "https://muse.ai/files/1352909037915404/1152060327615944/5j59xzqz0yn9lon9ex3q0eo4/NovaMark1Native.apk",
- "appVersionCode": 25,
- "appVersionName": "3.4",
- "configVersion": 8,
+ "apkSha256": "3fb09f32c4f663bf90cb487998f5a506ea94a681110a3240b7ae0fa5adcfd9ea",
+ "apkUrl": "https://muse.ai/files/1352909037915404/1104369992616873/ptk1ep3bumfek6mk0500n4k5/NovaMark1Native.apk",
+ "appVersionCode": 26,
+ "appVersionName": "3.5",
+ "configVersion": 9,
  "kitabAdditions": [
   {
    "text": "NOVA ka khud-update teen parat me hota hai. Pehli parat: dimag update — naye niyam aur nayi kitabein net se aati hain aur bina kuch install kiye lag jati hain; Ratndeep ki permission se ye khud hota hai aur lagne ke baad NOVA bata deta hai. Dusri parat: app update — naya version mile to NOVA khud download karta hai, SHA jaanch se pakka karta hai ki file sahi hai (jaanch fail ho to install ruk jata hai), phir bolta hai 'naya version taiyaar hai, Install par tap kar de'. Android ka niyam hai ki koi app chup-chaap khud ko install nahi kar sakti — Install par Ratndeep ka ek tap hamesha lagega, ye suraksha ka taala hai. Teesri parat: Mark 2 ki ghoshna — jab diary ke number pakke hote hain (samajh 90% se upar, seekha hua kaafi, ya 30 din aur 4 hafte ke snapshot), NOVA khud bolta hai ki Mark 2 ka time aa gaya hai; phir Ratndeep ki haan par naya version banta hai. Update link ab PERMANENT hai: manifest Ratndeep ke GitHub repo eyek8562-wq/Nova-updates par hai (raw.githubusercontent.com wala link) aur kabhi expire nahi hota. Manifest ke andar app file (APK) ka link khud taaza hota rehta hai — Ratndeep ko kabhi kuch paste nahi karna. Purane 2-din wale link ka chakkar khatam ho gaya hai.",
@@ -56,9 +56,13 @@
   {
    "topic": "mic test taala seedhi",
    "text": "Mic Test (v3.3): 'Apni Jaanch Kar' card par 'Mic Test Karo' button hai. Dabane par NOVA 3-4 second sunta hai — Ratndeep kuch bhi bole (jaise 'Nova test'). NOVA aawaj ka level aur suna hua shabd naap ke teen me se ek sach batata hai: shabd suna (pass), aawaj aayi par shabd nahi bane (paas se saaf bolo), ya koi aawaj nahi aayi (mic ijazat/cover jaancho). Mic sirf ijazat se pakka nahi mana jata — asal test hi saboot hai. Sunne ka niyam: ek samay par mic ka ek hi malik (app, background service, ya mic test) — do kaan kabhi saath nahi ladte. Recognizer phans jaye to watchdog naya kaan laga deta hai. App-band sunne wali service phone band-chalu ke baad khud zinda hone ki koshish karti hai; na ho to jaanch me 'Sunna Chalu Karo' button milega. Taala (v3.3): API key, pass aur diary Android Keystore ki chaabi se band hain. Chaabi seedhi se banti hai — StrongBox, phir TEE, phir halki chaabi — jo phone par chale wahi pakki. Vault card par dikhta hai kaunsi chaabi chali aur purana data taale me gaya ya nahi. Taala na chale to data saaf text me safe rehta hai (kuch khoyega nahi) aur app dobara khulne par phir koshish hoti hai; 'Taala Phir Try Karo' button bhi hai."
+  },
+  {
+   "topic": "saadgi-screen",
+   "text": "SAADGI screen (v3.5): app kholne par home screen saaf dikhti hai — beech me NOVA ka orb (gol ring), ek line me haalat (Sun raha hu / Soch raha hu / Bol raha hu / Kaam kar raha hu), aakhri baatcheet, aur neeche MIC button. Buttons ki bheed khatam hai. Orb dabane se baatcheet shuru/band hoti hai; bolte waqt dabane se NOVA ruk ke sunta hai. Settings upar daayein wale ⋯ nishan ke peeche hain — wahan saare purane card samuh me hain (Sunna aur Aawaj, Haath aur Screen, Dimag aur Seekhna, Suraksha aur Backup, Net aur Update). Roz ke kaam ke liye settings kholne ki zaroorat nahi — sab aawaj se hota hai: 'apni jaanch kar', 'backup banao', 'diary dikhao', 'video dekho' (video chunne ka parcha khul jata hai), 'mic test karo', 'haath test karo', 'screen samjhao', 'settings kholo', 'ghar wapas'. Jab kisi kaam me tap chahiye (pakki haan card, screen samjhao ke options, research report, backup ka pass) to wahi card khud saamne aa jata hai. 'Ghar wapas' bolne se orb wali screen wapas aati hai."
   }
  ],
- "notice": "Dimag update v7 lag gaya bhai — naya version v3.3 bhi taiyaar hai: taala (Keystore) ab seedhi se chalega aur mic ka asal 3-second test aa gaya hai. 'Update karo' bolo ya Install tap karo.",
+ "notice": "Dimag update v9 lag gaya bhai — naya version v3.5 SAADGI bhi taiyaar hai: app ab saaf hai, home par sirf orb hai aur sab kaam bolne se hota hai. \"Update karo\" bolo ya Install tap karo.",
  "promptAdditions": [
   "Khud-update ki sachai (jab Ratndeep puche 'tu khudko update kyu nahi kar sakta' ya update/link ki baat ho): sach bolo — mera dimag (niyam aur kitabein) khud update hota hai, net se naya dimag-config aata hai aur bina install kiye lag jata hai; lekin mera code (app) main chup-chaap khud nahi badal sakta, Android ka taala hai — naya version aaye to main bata dunga, download aur jaanch main karunga, bas Install par tera ek tap lagega. Ratndeep ne khud-update ki permission di hai: dimag config khud lagega, naya version khud download+jaanch hoga, ghoshna download ke baad hogi.",
   "Update link permanent hai: mera update link Ratndeep ke GitHub repo (eyek8562-wq/Nova-updates) par hai aur kabhi expire nahi hota. Ratndeep ko kabhi koi link paste nahi karna. App file (APK) ka link manifest ke andar khud taaza hota rehta hai. Link ya expiry ki baat aaye to yahi sach bolo — purani 'link khatam ho jayega' wali baat ab sach nahi hai.",
@@ -82,5 +86,5 @@
   "APNI JAANCH (v3.2): Ratndeep 'apni jaanch kar' bole to action apni_jaanch do. NOVA khud jaanchega — Haath on hai? orb ijazat? battery? pass set? key theek? net? mic? taala? backup? — aur har kharabi ka ilaaj button app me dega.",
   "Mic aur taala (v3.3): Ratndeep mic ki shikayat kare ya 'mic test' bole to use 'Apni Jaanch Kar' card ke 'Mic Test Karo' button ki taraf bhejo — 3 second bolne par NOVA level aur suna hua shabd naap ke sach batata hai. Taala (Keystore) ab chaabi-seedhi se chalta hai (StrongBox, TEE, halki chaabi) aur Vault card par kaunsi chaabi chali wo dikhta hai; taala fail ho to data saaf text me safe rehta hai aur agli launch par phir koshish hoti hai — ye sach bolo, jhootha 'band hai' mat bolo. App-band sunne wali service band mile to 'Sunna Chalu Karo' ilaaj batao."
  ],
- "whatsNew": "v3.4 Convo Mode: ek baar MIC dabao ya Nova+pass bolo — phir baatcheet bina button ke chalegi. MIC button hamesha neeche dikhega. App khulte hi sunna khud shuru."
+ "whatsNew": "v3.5 SAADGI: app ab movie Jarvis jaisa saaf hai — home par sirf orb, haalat aur baatcheet. Buttons ki bheed khatam; sab kaam aawaj se: backup banao, diary dikhao, video dekho, mic test karo, settings kholo. Settings upar wale ⋯ nishan ke peeche hain."
 }
