@@ -1,7 +1,7 @@
 {
- "apkSha256": "72b91ed0d40ed166264c54134b92a9b039a771e56dd495b17f92ee42da6d41cc",
- "apkUrl": "https://muse.ai/files/1352909037915404/1157643160517589/hutpaeyzd2dtgi05ekzsjeqy/NovaMark1Native.apk",
- "appVersionCode": 23,
+ "apkSha256": "3f0c5688726d85586019c291386240565af2eceeb262f6ec4d34ba204cba5aa8",
+ "apkUrl": "https://muse.ai/files/1352909037915404/1047460820986889/3rd57s7vklyued6pz2bxc8rg/NovaMark1Native.apk",
+ "appVersionCode": 24,
  "appVersionName": "3.3",
  "configVersion": 7,
  "kitabAdditions": [
@@ -82,5 +82,5 @@
   "APNI JAANCH (v3.2): Ratndeep 'apni jaanch kar' bole to action apni_jaanch do. NOVA khud jaanchega — Haath on hai? orb ijazat? battery? pass set? key theek? net? mic? taala? backup? — aur har kharabi ka ilaaj button app me dega.",
   "Mic aur taala (v3.3): Ratndeep mic ki shikayat kare ya 'mic test' bole to use 'Apni Jaanch Kar' card ke 'Mic Test Karo' button ki taraf bhejo — 3 second bolne par NOVA level aur suna hua shabd naap ke sach batata hai. Taala (Keystore) ab chaabi-seedhi se chalta hai (StrongBox, TEE, halki chaabi) aur Vault card par kaunsi chaabi chali wo dikhta hai; taala fail ho to data saaf text me safe rehta hai aur agli launch par phir koshish hoti hai — ye sach bolo, jhootha 'band hai' mat bolo. App-band sunne wali service band mile to 'Sunna Chalu Karo' ilaaj batao."
  ],
- "whatsNew": "v3.3 TAALA SEEDHI + MIC PAKKA: Keystore taala ab Cipher ke apne IV aur chaabi-seedhi (StrongBox/TEE/halki) se chalega — Vivo par band hone wala taala theek; migration atomic hai, data kabhi nahi khoyega. Mic: ek samay par ek malik, phansa recognizer khud naya banta hai, aur 'Apni Jaanch' me asal 3-second Mic Test hai — suna ya nahi, number ke saath."
+ "whatsNew": "v3.3 TAALA SEEDHI + MIC PAKKA: Keystore taala ab Cipher ke apne IV aur chaabi-seedhi (StrongBox/TEE/halki) se chalega — Vivo par band hone wala taala theek; migration atomic hai, data kabhi nahi khoyega. Mic: ek samay par ek malik, phansa recognizer khud naya banta hai, asal error Hinglish me dikhta hai, aur 'Apni Jaanch' me 3-second Mic Test + dono sunne wale toggle + service ki haalat — sab ilaaj button ke saath. Mic button ke neeche haalat bhi dikhegi: SUN RAHA HU ya Ruka hai + wajah."
 }
