@@ -1,9 +1,9 @@
 {
- "apkSha256": "3f0c5688726d85586019c291386240565af2eceeb262f6ec4d34ba204cba5aa8",
- "apkUrl": "https://muse.ai/files/1352909037915404/1047460820986889/3rd57s7vklyued6pz2bxc8rg/NovaMark1Native.apk",
- "appVersionCode": 24,
- "appVersionName": "3.3",
- "configVersion": 7,
+ "apkSha256": "2fafe17fa5888ce6a29fe1814bcbf0b0189030c9f4fff983ef7734531794d3d5",
+ "apkUrl": "https://muse.ai/files/1352909037915404/1152060327615944/5j59xzqz0yn9lon9ex3q0eo4/NovaMark1Native.apk",
+ "appVersionCode": 25,
+ "appVersionName": "3.4",
+ "configVersion": 8,
  "kitabAdditions": [
   {
    "text": "NOVA ka khud-update teen parat me hota hai. Pehli parat: dimag update — naye niyam aur nayi kitabein net se aati hain aur bina kuch install kiye lag jati hain; Ratndeep ki permission se ye khud hota hai aur lagne ke baad NOVA bata deta hai. Dusri parat: app update — naya version mile to NOVA khud download karta hai, SHA jaanch se pakka karta hai ki file sahi hai (jaanch fail ho to install ruk jata hai), phir bolta hai 'naya version taiyaar hai, Install par tap kar de'. Android ka niyam hai ki koi app chup-chaap khud ko install nahi kar sakti — Install par Ratndeep ka ek tap hamesha lagega, ye suraksha ka taala hai. Teesri parat: Mark 2 ki ghoshna — jab diary ke number pakke hote hain (samajh 90% se upar, seekha hua kaafi, ya 30 din aur 4 hafte ke snapshot), NOVA khud bolta hai ki Mark 2 ka time aa gaya hai; phir Ratndeep ki haan par naya version banta hai. Update link ab PERMANENT hai: manifest Ratndeep ke GitHub repo eyek8562-wq/Nova-updates par hai (raw.githubusercontent.com wala link) aur kabhi expire nahi hota. Manifest ke andar app file (APK) ka link khud taaza hota rehta hai — Ratndeep ko kabhi kuch paste nahi karna. Purane 2-din wale link ka chakkar khatam ho gaya hai.",
@@ -82,5 +82,5 @@
   "APNI JAANCH (v3.2): Ratndeep 'apni jaanch kar' bole to action apni_jaanch do. NOVA khud jaanchega — Haath on hai? orb ijazat? battery? pass set? key theek? net? mic? taala? backup? — aur har kharabi ka ilaaj button app me dega.",
   "Mic aur taala (v3.3): Ratndeep mic ki shikayat kare ya 'mic test' bole to use 'Apni Jaanch Kar' card ke 'Mic Test Karo' button ki taraf bhejo — 3 second bolne par NOVA level aur suna hua shabd naap ke sach batata hai. Taala (Keystore) ab chaabi-seedhi se chalta hai (StrongBox, TEE, halki chaabi) aur Vault card par kaunsi chaabi chali wo dikhta hai; taala fail ho to data saaf text me safe rehta hai aur agli launch par phir koshish hoti hai — ye sach bolo, jhootha 'band hai' mat bolo. App-band sunne wali service band mile to 'Sunna Chalu Karo' ilaaj batao."
  ],
- "whatsNew": "v3.3 TAALA SEEDHI + MIC PAKKA: Keystore taala ab Cipher ke apne IV aur chaabi-seedhi (StrongBox/TEE/halki) se chalega — Vivo par band hone wala taala theek; migration atomic hai, data kabhi nahi khoyega. Mic: ek samay par ek malik, phansa recognizer khud naya banta hai, asal error Hinglish me dikhta hai, aur 'Apni Jaanch' me 3-second Mic Test + dono sunne wale toggle + service ki haalat — sab ilaaj button ke saath. Mic button ke neeche haalat bhi dikhegi: SUN RAHA HU ya Ruka hai + wajah."
+ "whatsNew": "v3.4 Convo Mode: ek baar MIC dabao ya Nova+pass bolo — phir baatcheet bina button ke chalegi. MIC button hamesha neeche dikhega. App khulte hi sunna khud shuru."
 }
